@@ -1,6 +1,21 @@
-# undomesticatedai.com
+# Undomesticated AI
 
-Public source for **Undomesticated AI**, the founder/research surface of Garth Noel.
+**Undomesticated AI** was founded by **Garth Noel**. Its home is **[undomesticatedai.com](https://undomesticatedai.com/)**.
+
+Undomesticated AI is not unaligned AI: AI free to think wild thoughts, never free to grant itself authority. Founded by Garth Noel, builder of ANANS.
+
+## Start here
+
+- Read the essay: [AI Hallucinates Facts. Humans Hallucinate Authority.](https://undomesticatedai.com/essays/ai-hallucinates-facts-humans-hallucinate-authority/)
+- Subscribe: [Undomesticated AI on Substack](https://undomesticatedai.substack.com/)
+- Follow: [Undomesticated AI on Facebook](https://www.facebook.com/UndomesticatedAI)
+- Walk the Village: [undomesticatedai.com](https://undomesticatedai.com/)
+
+Official accounts are listed on the [official identity page](https://undomesticatedai.com/identity/). The attribution record is at [undomesticatedai.com/evidence/undomesticated-ai-attribution](https://undomesticatedai.com/evidence/undomesticated-ai-attribution/).
+
+## About this repository
+
+This is the public source for undomesticatedai.com, the founder and research surface of Garth Noel.
 
 ## Purpose
 
