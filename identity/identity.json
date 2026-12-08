@@ -19,8 +19,7 @@
     {"type":"social","provider":"Mastodon","handle":"@undomesticatedai@mastodon.social","url":"https://mastodon.social/@undomesticatedai","status":"OFFICIAL"},
     {"type":"link_page","provider":"Linktree","url":"https://linktr.ee/UndomesticatedAI","status":"OFFICIAL"},
     {"type":"founder_profile","provider":"LinkedIn","url":"https://www.linkedin.com/in/garth-noel-a686443/","status":"ATTRIBUTION_ANCHOR"},
-    {"type":"founder_researcher_id","provider":"ORCID","url":"https://orcid.org/0009-0007-5993-2573","status":"ATTRIBUTION_ANCHOR"},
-    {"type":"founder_profile","provider":"Reddit","handle":"u/Htrag_Leon","url":"https://www.reddit.com/user/Htrag_Leon/","status":"ATTRIBUTION_ANCHOR"}
+    {"type":"founder_researcher_id","provider":"ORCID","url":"https://orcid.org/0009-0007-5993-2573","status":"ATTRIBUTION_ANCHOR"}
   ],
   "sibling_identities": [
     {"name":"ANANS","canonical_domain":"https://www.anansai.org/","relationship":"SIBLING_RESEARCH_AND_BUILD_PROGRAMME","founder":"Garth Noel","description":"A separate research-and-build programme for development, testing, and practical applications; not an alternate identity for Undomesticated AI."}
