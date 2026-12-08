@@ -109,3 +109,17 @@ body{overflow:auto}
 .destinations{padding-bottom:1.7rem}
 }
 .quote a{text-decoration:underline;text-decoration-color:currentColor;text-underline-offset:.14em}.quote a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.brand span{color:var(--ink);font-weight:600;letter-spacing:.02em}
+.start-here{position:absolute;z-index:9;left:0;right:0;bottom:2.9rem;display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.1rem;padding:.35rem clamp(1rem,3vw,3rem);background:rgba(3,10,8,.82);border-top:1px solid rgba(229,185,94,.45);font-size:.82rem;line-height:1.3}
+.start-here h2{margin:0;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.start-here ul{display:flex;flex-wrap:wrap;gap:0 1.1rem;margin:0;padding:0;list-style:none}
+.start-here a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline;text-decoration-color:rgba(229,185,94,.6);text-underline-offset:.18em}
+.start-here a:hover{color:var(--gold)}
+.start-here a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+@media(max-width:959px),(max-aspect-ratio:4/3),(max-height:500px) {
+.start-here{position:relative;bottom:auto;display:block;margin:1rem clamp(1rem,3vw,3rem) 0;padding:.7rem 1rem;border:1px solid rgba(229,185,94,.45);border-radius:.6em;background:rgba(5,14,11,.86)}
+.start-here ul{display:grid;gap:0}
+}
+@media(forced-colors:active) {
+.start-here{border:1px solid CanvasText}
+}
