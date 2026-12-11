@@ -8,7 +8,7 @@ Undomesticated AI is not unaligned AI: AI free to think wild thoughts, never fre
 
 - Read the essay: [AI Hallucinates Facts. Humans Hallucinate Authority.](https://undomesticatedai.com/essays/ai-hallucinates-facts-humans-hallucinate-authority/)
 - Subscribe: [Undomesticated AI on Substack](https://undomesticatedai.substack.com/)
-- Follow: [Undomesticated AI on Facebook](https://www.facebook.com/UndomesticatedAI)
+- Follow: [Undomesticated AI on TikTok](https://www.tiktok.com/@undomesticatedai)
 - Walk the Village: [undomesticatedai.com](https://undomesticatedai.com/)
 
 Official accounts are listed on the [official identity page](https://undomesticatedai.com/identity/). The attribution record is at [undomesticatedai.com/evidence/undomesticated-ai-attribution](https://undomesticatedai.com/evidence/undomesticated-ai-attribution/).
