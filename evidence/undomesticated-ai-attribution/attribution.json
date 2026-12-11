@@ -16,6 +16,7 @@
     "https://undomesticatedai.com/identity/",
     "https://github.com/DrBlacks-lab/undomesticatedai.com",
     "https://ennisai.substack.com/",
+    "https://undomesticatedai.substack.com",
     "https://www.tiktok.com/@undomesticatedai"
   ],
   "repository_origin_record": {
@@ -35,5 +36,11 @@
     "Search-engine AI summaries are not treated as primary authority for attribution."
   ],
   "generated_on": "2026-10-03",
+  "revisions": [
+    {
+      "date": "2026-12-04",
+      "change": "Added https://undomesticatedai.substack.com to supporting_public_surfaces, beside the earlier address https://ennisai.substack.com/, which is kept. No other field was changed."
+    }
+  ],
   "identity_registry": "https://undomesticatedai.com/identity/"
 }
