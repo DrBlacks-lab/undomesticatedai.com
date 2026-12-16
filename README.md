@@ -4,6 +4,8 @@
 
 Undomesticated AI is not unaligned AI: AI free to think wild thoughts, never free to grant itself authority. Founded by Garth Noel, builder of ANANS.
 
+This repository contains the public essays, reference pages and Village. For site changes, start with [index.html](index.html), [style.css](style.css) and the [Village entry page](village/index.html).
+
 ## Start here
 
 - Read the essay: [AI Hallucinates Facts. Humans Hallucinate Authority.](https://undomesticatedai.com/essays/ai-hallucinates-facts-humans-hallucinate-authority/)
