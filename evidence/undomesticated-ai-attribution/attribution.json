@@ -2,9 +2,16 @@
   "artifact_type": "PUBLIC_ATTRIBUTION_RECEIPT",
   "subject": "Undomesticated AI",
   "attributed_to": "Garth Noel",
-  "claim": "\"Undomesticated AI\" is a named research concept and public research surface developed and publicly authored by Garth Noel, with a documented public publication record no later than 2026-05-04.",
+  "claim": "\"Undomesticated AI\" is a named research concept and public research surface developed and publicly authored by Garth Noel, with a documented public publication record no later than 2026-04-29.",
   "claim_state": "PUBLIC_ATTRIBUTION_SUPPORTED",
   "earliest_public_record_located": {
+    "date": "2026-04-29",
+    "title": "Undomesticated AI: A Photon of Truth",
+    "author": "Garth Noel",
+    "url": "https://undomesticatedai.substack.com/p/undomesticated-ai-a-photon-of-truth",
+    "note": "Earliest verified publication located; not a claim of first-ever use."
+  },
+  "definition_record": {
     "date": "2026-05-04",
     "title": "What Is Undomesticated AI?",
     "author": "Garth Noel",
@@ -35,5 +42,11 @@
     "Search-engine AI summaries are not treated as primary authority for attribution."
   ],
   "generated_on": "2026-10-03",
+  "revisions": [
+    {
+      "date": "2026-12-08",
+      "change": "earliest_public_record_located changed from What Is Undomesticated AI? (LinkedIn, 2026-05-04) to Undomesticated AI: A Photon of Truth (Substack, 2026-04-29); the 2026-05-04 article moved to the new definition_record field; the date in claim changed to match. No other field was changed."
+    }
+  ],
   "identity_registry": "https://undomesticatedai.com/identity/"
 }
